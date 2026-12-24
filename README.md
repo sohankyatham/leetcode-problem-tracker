@@ -1,6 +1,8 @@
 # LeetCode Problem Tracker
 
-A one-page tracker for the NeetCode 150 with built-in spaced review. Check off a problem when you solve it, and it comes back on a schedule so you actually remember it.
+A leetcode problem tracker for the NeetCode 150 with built-in spaced review. Check off a problem when you solve it, and it comes back on a schedule so you actually remember it. You can add additional problems that you have solved as well.
+
+![Screenshot of the LeetCode Problem Tracker](problem_tracker_image.png)
 
 ## How it works
 
@@ -34,10 +36,6 @@ Other browsers (Safari, Firefox) can't write to a file this way. There, progress
 ## Optional: the tracker.py app
 
 If you'd rather not use a save file, run `python3 tracker.py` in this folder (on Windows: `python tracker.py`). It opens the tracker at `http://localhost:8765` and saves every click to `progress.json` in this folder, in any browser. It needs the terminal window to stay open while you use it.
-
-## Optional: GitHub Pages
-
-In the repo, go to **Settings → Pages**. Set **Source: Deploy from a branch**, **Branch: `main`**, folder **`/ (root)`**, then click **Save**. After about a minute it's live at `https://<your-username>.github.io/leetcode-problem-tracker/`. The save-file feature works there too. Anyone else who opens the link gets their own empty tracker and can't see yours.
 
 ## Suggested daily routine
 
